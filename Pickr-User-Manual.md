@@ -10,4 +10,4 @@ In the installation, we will be using the MongoDB daemon mongod and the MongoDB 
 
 The project repository can then be cloned with the following command
 
-https://github.com/cs130-w21/21.git
+git clone https://github.com/cs130-w21/21.git
