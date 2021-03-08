@@ -40,6 +40,8 @@ Now, the application will open up on your default browser on localhost:8000.
 
 # Using the application
 
+Pickr is an application for groups of users who are indecisive about different options. Pickr helps UCLA students pick places to study or places to eat by placing everyone in a group and having a voting/swiping session. Furthermore, Pickr also supports custom option nominations in situations where a group of students may be indecisive about other options.
+
 Once the application starts, the Main Menu will be displayed on the home page.
 
 ![image](https://drive.google.com/uc?export=view&id=1ZSVIc82sKUI_uHtQpHK7bNuU5B7xfgk0)
@@ -49,6 +51,10 @@ On the home page, users will have the option to either join a room or create a r
 If a user clicks on the Create a Room button, they will be redirected to a new room with a room code they can share with their friends to join the same session.
 
 ![image](https://drive.google.com/uc?export=view&id=15UyzMTLzK_xOcIlSLXEDp-7k_TGAHZKa)
+
+In the Create Room page, users can select an option to decide whether or not they want to nominate custom options to pick based on the default UCLA options for studying or for a place to eat.
+
+![image](https://drive.google.com/uc?export=view&id=1y84aK8gaCSVvBrnCxssmOC5ngRgY9z6L)
 
 If a user clicks on the Join a Room button, they will be redirected to a page where they can enter a room code to join another friends' session.
 
