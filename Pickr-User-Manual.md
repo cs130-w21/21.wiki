@@ -44,27 +44,27 @@ Pickr is an application for groups of users who are indecisive about different o
 
 Once the application starts, the Main Menu will be displayed on the home page.
 
-<img src="https://drive.google.com/uc?export=view&id=1ZSVIc82sKUI_uHtQpHK7bNuU5B7xfgk0" width="200" height="350">
+<img src="https://drive.google.com/uc?export=view&id=1ZSVIc82sKUI_uHtQpHK7bNuU5B7xfgk0" width="200" height="330">
 
 On the home page, users will have the option to either join a room or create a room of their own.
 
 If a user clicks on the Create a Room button, they will be redirected to the create a room page.
 
-<img src="https://drive.google.com/uc?export=view&id=15UyzMTLzK_xOcIlSLXEDp-7k_TGAHZKa" width="200" height="350">
+<img src="https://drive.google.com/uc?export=view&id=15UyzMTLzK_xOcIlSLXEDp-7k_TGAHZKa" width="200" height="330">
 
 In the Create Room page, the owner can select three different options. The first two options are for swiping on UCLA locations for places to eat or for places to study. The third option allows for custom user nominations so that voting can be done on any nominations put up by users in the group.
 
-![image](https://drive.google.com/uc?export=view&id=1y84aK8gaCSVvBrnCxssmOC5ngRgY9z6L)
+<img src="https://drive.google.com/uc?export=view&id=1y84aK8gaCSVvBrnCxssmOC5ngRgY9z6L" width="200" height="330">
 
 Once the options are selected and the create room button is clicked, users will be redirected to the actual room where it will display the unique room code of the room that they can share to their friends so that friends can join the session. 
 
 If one of the default UCLA room options is selected, swiping immediately begins for the user. In addition, the room code will be displayed at the bottom so that the room can be shared.
 
-![image](https://drive.google.com/uc?export=view&id=1F7MnE6LDGGkfFz3qrfJkJAIXsE4v42f4)
+<img src="https://drive.google.com/uc?export=view&id=1F7MnE6LDGGkfFz3qrfJkJAIXsE4v42f4" width="200" height="330">
 
 If the custom option is selected, users will be able to nominate their own options. The room code will also be displayed at the bottom. Here, users can add as many options as they like. Once they are finished, they can click the done button to be redirected to the swiping/voting stage.
 
-![image](https://drive.google.com/uc?export=view&id=1puDPx_RbnuXAaTEmsfqAixHTPJzNLPi-)
+<img src="https://drive.google.com/uc?export=view&id=1puDPx_RbnuXAaTEmsfqAixHTPJzNLPi-" width="200" height="330">
 
 If another user clicks on the Join a Room button, they will be redirected to a page where they can enter a room code to join another friends' session. Then, they will also be redirected to the nomination stage where they can add their own options they would prefer.
 
