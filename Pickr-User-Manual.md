@@ -90,6 +90,11 @@ Once all users are done swiping, we have the results!
 
 ## Results
 
+Once the votes are in, the app has decided! The results are displayed with the vote counts and there's a button to return to the Main Menu once again.
+
+![image](https://drive.google.com/uc?export=view&id=1KugeDeKk3LskBTeXrMA-48B9EtNMn_75)
+
+
 
 
 
