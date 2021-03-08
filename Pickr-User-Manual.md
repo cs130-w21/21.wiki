@@ -52,7 +52,7 @@ If a user clicks on the Create a Room button, they will be redirected to the cre
 
 ![image](https://drive.google.com/uc?export=view&id=15UyzMTLzK_xOcIlSLXEDp-7k_TGAHZKa)
 
-In the Create Room page, users can select an option to decide whether or not they want to nominate custom options to pick based on the default UCLA options for studying or for a place to eat.
+In the Create Room page, the owner can select three different options. The first two options are for swiping on UCLA locations for places to eat or for places to study. The third option allows for custom user nominations so that voting can be done on any nominations put up by users in the group.
 
 ![image](https://drive.google.com/uc?export=view&id=1y84aK8gaCSVvBrnCxssmOC5ngRgY9z6L)
 
@@ -78,6 +78,9 @@ Once all users are ready, the swiping/voting begins!
 
 ## Swiping 
 
+Users can then swipe right to vote yes if they like an option and swipe left if they do not like an option. 
+
+![image](https://drive.google.com/uc?export=view&id=1i1XESnK5XZM2Yo1gOFzEUhpx8vkrYLHn)
 
 
 
