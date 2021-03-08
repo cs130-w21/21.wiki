@@ -82,6 +82,14 @@ Users can then swipe right to vote yes if they like an option and swipe left if 
 
 ![image](https://drive.google.com/uc?export=view&id=1i1XESnK5XZM2Yo1gOFzEUhpx8vkrYLHn)
 
+If any user finishes swiping early, they will be placed in a waiting state while others are still deciding on the options.
+
+![image](https://drive.google.com/uc?export=view&id=1GhA323zC9y-2PdXDz9pn7MTDrDe75dWK)
+
+Once all users are done swiping, we have the results!
+
+## Results
+
 
 
 
