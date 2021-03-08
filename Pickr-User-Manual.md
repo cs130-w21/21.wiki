@@ -44,7 +44,7 @@ Pickr is an application for groups of users who are indecisive about different o
 
 Once the application starts, the Main Menu will be displayed on the home page.
 
-<img src="/screenshots/Pickr_Main_Menu" width="200" height="330">
+<img src="/screenshots/Pickr_Main_Menu.png" width="200" height="330">
 
 On the home page, users will have the option to either join a room or create a room of their own.
 
