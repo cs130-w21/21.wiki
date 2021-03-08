@@ -50,7 +50,7 @@ On the home page, users will have the option to either join a room or create a r
 
 If a user clicks on the Create a Room button, they will be redirected to the create a room page.
 
-![image](https://drive.google.com/uc?export=view&id=15UyzMTLzK_xOcIlSLXEDp-7k_TGAHZKa)
+<img src="https://drive.google.com/uc?export=view&id=15UyzMTLzK_xOcIlSLXEDp-7k_TGAHZKa" width="200" height="350">
 
 In the Create Room page, the owner can select three different options. The first two options are for swiping on UCLA locations for places to eat or for places to study. The third option allows for custom user nominations so that voting can be done on any nominations put up by users in the group.
 
