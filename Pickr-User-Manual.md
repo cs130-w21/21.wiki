@@ -38,3 +38,9 @@ npm start
 
 Now, the application will open up on your default browser on localhost:8000.
 
+# Using the application
+
+Once the application starts, the Main Menu will be displayed on the home page.
+
+![image](https://drive.google.com/uc?export=view&id=1ZSVIc82sKUI_uHtQpHK7bNuU5B7xfgk0)
+
