@@ -66,8 +66,19 @@ If the custom option is selected, users will be able to nominate their own optio
 
 ![image](https://drive.google.com/uc?export=view&id=1puDPx_RbnuXAaTEmsfqAixHTPJzNLPi-)
 
-
-If a user clicks on the Join a Room button, they will be redirected to a page where they can enter a room code to join another friends' session.
+If another user clicks on the Join a Room button, they will be redirected to a page where they can enter a room code to join another friends' session. Then, they will also be redirected to the nomination stage where they can add their own options they would prefer.
 
 ![image](https://drive.google.com/uc?export=view&id=1-pEZBuVpPwBKsmS5TNUWc9S6gn-TGueZ)
+
+If any user finishes their nominations while the other users are still nominating, then there will be a waiting page.
+
+![image](https://drive.google.com/uc?export=view&id=1AjYMCJWQ3pjydnlhN_wYqFCO-OTAe9PK)
+
+Once all users are ready, the swiping/voting begins!
+
+## Swiping 
+
+
+
+
 
