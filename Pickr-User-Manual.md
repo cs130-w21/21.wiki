@@ -48,13 +48,24 @@ Once the application starts, the Main Menu will be displayed on the home page.
 
 On the home page, users will have the option to either join a room or create a room of their own.
 
-If a user clicks on the Create a Room button, they will be redirected to a new room with a room code they can share with their friends to join the same session.
+If a user clicks on the Create a Room button, they will be redirected to the create a room page.
 
 ![image](https://drive.google.com/uc?export=view&id=15UyzMTLzK_xOcIlSLXEDp-7k_TGAHZKa)
 
 In the Create Room page, users can select an option to decide whether or not they want to nominate custom options to pick based on the default UCLA options for studying or for a place to eat.
 
 ![image](https://drive.google.com/uc?export=view&id=1y84aK8gaCSVvBrnCxssmOC5ngRgY9z6L)
+
+Once the options are selected and the create room button is clicked, users will be redirected to the actual room where it will display the unique room code of the room that they can share to their friends so that friends can join the session. 
+
+If one of the default UCLA room options is selected, swiping immediately begins for the user. In addition, the room code will be displayed at the bottom so that the room can be shared.
+
+![image](https://drive.google.com/uc?export=view&id=1F7MnE6LDGGkfFz3qrfJkJAIXsE4v42f4)
+
+If the custom option is selected, users will be able to nominate their own options. The room code will also be displayed at the bottom. Here, users can add as many options as they like. Once they are finished, they can click the done button to be redirected to the swiping/voting stage.
+
+![image](https://drive.google.com/uc?export=view&id=1puDPx_RbnuXAaTEmsfqAixHTPJzNLPi-)
+
 
 If a user clicks on the Join a Room button, they will be redirected to a page where they can enter a room code to join another friends' session.
 
