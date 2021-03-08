@@ -68,11 +68,11 @@ If the custom option is selected, users will be able to nominate their own optio
 
 If another user clicks on the Join a Room button, they will be redirected to a page where they can enter a room code to join another friends' session. Then, they will also be redirected to the nomination stage where they can add their own options they would prefer.
 
-![image](https://drive.google.com/uc?export=view&id=1-pEZBuVpPwBKsmS5TNUWc9S6gn-TGueZ)
+<img src="https://drive.google.com/uc?export=view&id=1-pEZBuVpPwBKsmS5TNUWc9S6gn-TGueZ" width="200" height="330">
 
 If any user finishes their nominations while the other users are still nominating, then there will be a waiting page.
 
-![image](https://drive.google.com/uc?export=view&id=1AjYMCJWQ3pjydnlhN_wYqFCO-OTAe9PK)
+<img src="https://drive.google.com/uc?export=view&id=1AjYMCJWQ3pjydnlhN_wYqFCO-OTAe9PK" width="200" height="330">
 
 Once all users are ready, the swiping/voting begins!
 
@@ -80,11 +80,11 @@ Once all users are ready, the swiping/voting begins!
 
 Users can then swipe right to vote yes if they like an option and swipe left if they do not like an option. 
 
-![image](https://drive.google.com/uc?export=view&id=1i1XESnK5XZM2Yo1gOFzEUhpx8vkrYLHn)
+<img src="https://drive.google.com/uc?export=view&id=1i1XESnK5XZM2Yo1gOFzEUhpx8vkrYLHn" width="200" height="330">
 
 If any user finishes swiping early, they will be placed in a waiting state while others are still deciding on the options.
 
-![image](https://drive.google.com/uc?export=view&id=1GhA323zC9y-2PdXDz9pn7MTDrDe75dWK)
+<img src="https://drive.google.com/uc?export=view&id=1GhA323zC9y-2PdXDz9pn7MTDrDe75dWK" width="200" height="330">
 
 Once all users are done swiping, we have the results!
 
@@ -92,7 +92,7 @@ Once all users are done swiping, we have the results!
 
 Once the votes are in, the app has decided! The results are displayed with the vote counts and there's a button to return to the Main Menu once again.
 
-![image](https://drive.google.com/uc?export=view&id=1KugeDeKk3LskBTeXrMA-48B9EtNMn_75)
+<img src="https://drive.google.com/uc?export=view&id=1KugeDeKk3LskBTeXrMA-48B9EtNMn_75" width="200" height="330">
 
 
 
