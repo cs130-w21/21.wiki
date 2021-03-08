@@ -64,7 +64,7 @@ If one of the default UCLA room options is selected, swiping immediately begins 
 
 If the custom option is selected, users will be able to nominate their own options. The room code will also be displayed at the bottom. Here, users can add as many options as they like. Once they are finished, they can click the done button to be redirected to the swiping/voting stage.
 
-<img src="https://drive.google.com/uc?export=view&id=1puDPx_RbnuXAaTEmsfqAixHTPJzNLPi-" width="200" height="330">
+<img src="https://drive.google.com/uc?export=view&id=1puDPx_RbnuXAaTEmsfqAixHTPJzNLPi-" width="800" height="450">
 
 If another user clicks on the Join a Room button, they will be redirected to a page where they can enter a room code to join another friends' session. Then, they will also be redirected to the nomination stage where they can add their own options they would prefer.
 
