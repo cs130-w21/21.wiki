@@ -44,3 +44,13 @@ Once the application starts, the Main Menu will be displayed on the home page.
 
 ![image](https://drive.google.com/uc?export=view&id=1ZSVIc82sKUI_uHtQpHK7bNuU5B7xfgk0)
 
+On the home page, users will have the option to either join a room or create a room of their own.
+
+If a user clicks on the Create a Room button, they will be redirected to a new room with a room code they can share with their friends to join the same session.
+
+![image](https://drive.google.com/uc?export=view&id=15UyzMTLzK_xOcIlSLXEDp-7k_TGAHZKa)
+
+If a user clicks on the Join a Room button, they will be redirected to a page where they can enter a room code to join another friends' session.
+
+![image](https://drive.google.com/uc?export=view&id=1-pEZBuVpPwBKsmS5TNUWc9S6gn-TGueZ)
+
